@@ -1,27 +1,58 @@
 # Agent Shorthands
 
-**Speak less. Mean more.**
+**Type less. Get more.**
 
-A compact, human-readable, model-independent language for expressing intent to AI agents. Less prompting. More engineering.
+**Less typing → Win.**
 
-| Command | Intent |
+A free, open-source shorthand language for everyday AI conversations, designed to work across models and agents.
+
+## Try it
+
+Instead of typing:
+
+> Summarize this document, identify the main problems and suggest the next three steps.
+
+Type:
+
+`sum problems? n3`
+
+For developers:
+
+> Review my code, find potential bugs, suggest improvements and record the findings in GitHub.
+
+`rev bugs? opt? >> gh++`
+
+GitHub updates require an authorized, configured destination. These are illustrative examples, not benchmark results.
+
+| Shorthand | Intent |
 |---|---|
-| `p` | Propose a plan |
+| `why?` | Explain why |
+| `p` | Make a plan |
 | `s` | Report status |
-| `GPU? @Thor` | Inspect GPU status on a named host |
-| `oss?` | Find existing open-source solutions |
-| `orig?` | Assess originality and prior art |
-| `vp:marketing` | Evaluate from a marketing viewpoint |
-| `gh++` | Persist relevant discussion and decisions in GitHub |
-| `block? n3` | Identify blockers and recommend three next steps |
+| `alt?` | Find alternatives |
+| `rec?` | Recommend an option |
+| `n3` | Suggest three next steps |
+| `short` | Make it shorter |
+| `vs` | Compare |
+| `fact?` | Verify facts |
+| `cost?` | Estimate cost |
 
-## Why
-Long prompts repeatedly express the same operational intentions. A shared, composable vocabulary reduces human attention cost and can route exact commands without invoking a language model. Unlike application-specific slash commands, this is intended as a portable human–agent convention, not a shell or a new model protocol.
+## One language, many domains
+
+- **Universal Core**: everyday conversations, decisions, writing, learning and research; about 20–30 commands.
+- **Engineering Pack**: GitHub, code review, systems, AI infrastructure, testing and operations. Examples: `GPU? @Thor`, `oss?`, `gh++`.
+- **Future packs**: business, research, management and personal workflows, based on demonstrated demand.
+
+No programming experience should be required for the core. Natural language remains available at all times. Learn shortcuts incrementally, not a whole grammar upfront.
 
 ## Getting started
-Read [the draft specification](SPEC.md), provide it to your agent as instructions, and try the examples. Agents must respect existing permissions and distinguish actual tool results from estimates. No runtime is implemented yet; compatibility and token savings are hypotheses to test.
 
-## Project
-The initial audience is software engineers, SREs, system engineers and AI power users. Future domain dictionaries may serve research, management and business. See [related work](RELATED-WORK.md) and [roadmap](ROADMAP.md).
+Read the [draft specification](SPEC.md), provide it to your agent as instructions, and try a few commands. Agents must respect existing permissions and distinguish actual tool results from estimates. No runtime is implemented yet; cross-model compatibility and time savings are hypotheses to test.
 
-Contributions and feedback welcome through GitHub issues. Draft v0.1; command semantics may change.
+## Why
+
+Repeatedly typing the same intentions creates friction. Shared shortcuts aim to reduce typing, mental effort and unnecessary clarification without sacrificing clarity or user control. This is not a new shell, model protocol or general-purpose agent framework.
+
+See [strategy and positioning](STRATEGY.md), [related work](RELATED-WORK.md) and [roadmap](ROADMAP.md).
+
+Apache-2.0. Contributions and feedback welcome. Draft specification; semantics may change.
