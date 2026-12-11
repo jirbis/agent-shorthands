@@ -40,7 +40,8 @@ GitHub updates require an authorized, configured destination. These are illustra
 ## One language, many domains
 
 - **Universal Core**: everyday conversations, decisions, writing, learning and research; about 20–30 commands.
-- **Engineering Pack**: GitHub, code review, systems, AI infrastructure, testing and operations. Examples: `GPU? @Thor`, `oss?`, `gh++`.
+- **Developer Pack — extension #1**: coding, debugging, code review, Git/GitHub, testing, CI/CD and documentation. Examples: `rev bugs?`, `test?`, `gh++`.
+- **System Engineering Pack — extension #2**: hardware, OS, networking, infrastructure, local AI and operations. Examples: `GPU? @Thor`, `RAM?`, `rca`.
 - **Future packs**: business, research, management and personal workflows, based on demonstrated demand.
 
 No programming experience should be required for the core. Natural language remains available at all times. Learn shortcuts incrementally, not a whole grammar upfront.
