@@ -71,9 +71,17 @@ Examples:
 - `why? short`: give a concise explanation.
 - `vp:customer cons?`: identify disadvantages from a customer perspective.
 
-## Engineering Pack and extended vocabulary
+## Developer Pack (extension #1)
 
-The previously published engineering vocabulary is preserved below for compatibility. Rows may also contain universal commands and cross-domain modifiers; their final registry classification is pending. Specialized packs should not be required for normal conversation. Define stable intent IDs, namespaces for collisions and explicit extension rules before freezing the machine-readable registry.
+First professional extension, aimed at software developers and coding-agent users. Candidate commands: `bugs?`, `fix?`, `fix!`, `rev`, `diff?`, `git?`, `gh?`, `gh++`, `gh#N?`, `gh#N++`, `iss?`, `iss+`, `iss+!`, `pr?`, `pr+`, `pr+!`, `pr#N?`, `ci?`, `ci??`, `test?`, `test+`, `test!`, `reg?`, `merge?`, `merge!`, `doc+`, `doc++`, `adr+`, `oss?`, `reuse?`, `arch?`. `bugs?` is a proposed new read-only command: identify potential bugs with evidence; do not modify code. Shared core commands retain their meaning. Developer Pack is the first extension to be validated and released.
+
+## System Engineering Pack (extension #2)
+
+Second professional extension, aimed at system engineers, DevOps/SRE and AI infrastructure operators. Candidate domains: hardware and OS telemetry (`GPU?`, `RAM?`, `VRAM?`, `GTT?`), services, networking, diagnosis (`diag`, `rca`, `hc`), security, deployment, backup/recovery, local LLMs and cluster operations. Preserve the existing vocabulary and share generic development commands where appropriate; avoid conflicting definitions. No infrastructure access is required for the Universal Core or Developer Pack.
+
+## Extended vocabulary (compatibility reference)
+
+The previously published vocabulary is preserved below for compatibility. Rows may contain Universal Core, Developer Pack, System Engineering Pack and cross-domain modifiers; final registry classification is pending. Specialized packs should not be required for normal conversation. Define stable intent IDs, namespaces for collisions and explicit extension rules before freezing the machine-readable registry.
 
 ### Existing command dictionary
 Each row groups related commands; meanings correspond in order.
